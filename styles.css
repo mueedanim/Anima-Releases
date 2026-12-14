@@ -38,7 +38,7 @@ h1 em { color: var(--plum); font-family: Georgia, serif; font-weight: 400; lette
 .primary:hover { background: #653251; }
 .secondary { border: 1px solid var(--line); background: #fff9f5; }
 .secondary:hover { background: #f5e5ed; }
-.desktop { position: relative; aspect-ratio: 3.75; min-height: 165px; border-radius: 26px; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 72% 108%, #9e477a 0, transparent 49%), radial-gradient(ellipse at 82% 10%, #62375d 0, transparent 43%), radial-gradient(ellipse at 17% -18%, #4f3b75 0, transparent 56%), #1b1627; box-shadow: 0 22px 66px #39213b36, inset 0 0 0 1px #fff2; }
+.desktop { position: relative; width: 100%; aspect-ratio: 3.75; min-height: 165px; border-radius: 26px; isolation: isolate; overflow: hidden; background: radial-gradient(ellipse at 72% 108%, #9e477a 0, transparent 49%), radial-gradient(ellipse at 82% 10%, #62375d 0, transparent 43%), radial-gradient(ellipse at 17% -18%, #4f3b75 0, transparent 56%), #1b1627; box-shadow: 0 22px 66px #39213b36, inset 0 0 0 1px #fff2; }
 .desktop-window { position: absolute; pointer-events: none; inset: 22% 25% -17% 25%; border: 1px solid #f5ddec55; background: #45334caa; border-radius: 16px 16px 0 0; box-shadow: 0 12px 40px #12051a77; transform: rotate(-5deg); }
 .window-top { height: 24px; border-bottom: 1px solid #edd5eb35; display: flex; align-items: center; gap: 4px; padding-left: 11px; }
 .window-top i { width: 5px; height: 5px; border-radius: 50%; background: #edc0db99; }
