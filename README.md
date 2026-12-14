@@ -7,6 +7,7 @@
 <p align="center">A customizable dock for Windows with apps, media controls, and live widgets.</p>
 
 <p align="center">
+  <a href="https://mueedanim.github.io/Anima-Releases/">Website and promo</a> ·
   <a href="https://github.com/mueedanim/Anima-Releases/releases/tag/v2.0.5"><strong>Download v2.0.5 Public Beta</strong></a> ·
   <a href="https://github.com/mueedanim/Anima-Releases/issues/new">Report an issue</a> ·
   <a href="https://ko-fi.com/mueedanim">Support Anima</a>
